@@ -103,5 +103,3 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 
 ---
-
-If you'd like me to update specific sections (like adding exact API keys, backend endpoi
